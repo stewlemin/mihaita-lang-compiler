@@ -30,7 +30,7 @@ From the project's root directory, build the Java Compiler:
 mvn compile
 ```
 
-Then build the Sprockell simulator so the generated code can run on it:
+Then build the Sprockell processor simulator so the generated code can run on it:
 ```bash
 cd sprockell
 stack build
@@ -42,11 +42,11 @@ cd ..
 The 'code_examples' directory contains code examples, with all of the features included in the language.
 
 ## Control Flow
-The ".msm" files go through the compiler written in Java, which then sends instructions to the virtual processor. These instructions are then translated into equivalent Haskell code and the output is presented in the CLI.
+The `.msm` files go through the compiler written in Java, which then sends instructions to the virtual processor. These instructions are then translated into equivalent Haskell code and the output is presented in the CLI.
 
 ## Running the compiler
 
-To run the compiler on a MihaitaLang ('.msm') file, 'cd' to the project's root directory and use the following command in the terminal:
+To run the compiler on a MihaitaLang ,`.msm`, file, `cd` to the project's root directory and use the following command in the terminal:
 
 
 ```bash
