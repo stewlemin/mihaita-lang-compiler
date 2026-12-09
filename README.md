@@ -25,7 +25,7 @@ stack --version
 ```
 ## First-time setup
 After unzipping the project, run these once to build both parts of the compiler.
-From the SprockellCompiler directory, build the Java Compiler:
+From the project's root directory, build the Java Compiler:
 ```bash
 mvn compile
 ```
@@ -37,9 +37,16 @@ stack build
 cd ..
 ```
 
+## Language Structure
+
+The 'code_examples' directory contains code examples, with all of the features included in the language.
+
+## Control Flow
+The ".msm" files go through the compiler written in Java, which then sends instructions to the virtual processor. These instructions are then translated into equivalent Haskell code and the output is presented in the CLI.
+
 ## Running the compiler
 
-To run the compiler on a MihaitaLang ('.msm') file, 'cd' to the SprockellCompiler directory and use the following command in the terminal:
+To run the compiler on a MihaitaLang ('.msm') file, 'cd' to the project's root directory and use the following command in the terminal:
 
 
 ```bash
@@ -51,7 +58,7 @@ mvn exec:java -Dexec.mainClass="ut.pp.Main" -Dexec.args="results/semantic/correc
 ```
 If your '.msm' file is inside the SprockellCompiler directory, use a relative path. If it's elsewhere on your system, give its absolute path.
 
-This writes the generated SPRIL code to 'SprockellCompiler/output/Generated.hs'.
+This writes the generated SPRIL code to './output/Generated.hs'.
 
 Then change directory to sprockell:
 ```bash
@@ -61,7 +68,7 @@ And run the following command to run the source code on the processor:
 ```bash
 stack runghc ../output/Generated.hs
 ```
-To compile another program don't forget to go back to SprockellCompiler directory.
+To compile another program don't forget to go back to the project's root directory.
 ```bash
 cd ..
 ```
